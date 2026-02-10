@@ -1,0 +1,18 @@
+---
+title: GRAIL multi-cancer test 
+---
+
+## Details of the algorithm
+
+
+### Refs
+
+Sensitive and specific multi-cancer detection and localization ...
+
+Evaluation of cell-free DNA approaches for multi-cancer early ...
+
+
+The Circulating Cell-free Genome Atlas (CCGA; NCT02889978 ) study was designed to determine whether genome-wide cfDNA sequencing in combination with machine learni
+
+ScienceDirect.com
+

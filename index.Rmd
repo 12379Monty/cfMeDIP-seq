@@ -1,0 +1,11 @@
+---
+title: "cfMeDIP-seq: A protocol for methalomic profiling"
+---
+
+## About This Site
+
+This is the landing page. Use the sidebar on the left to navigate topics.
+
+```{r, echo=F, eval=F}
+cat("Site built on:", format(Sys.time(), "%Y-%m-%d %H:%M"))
+```

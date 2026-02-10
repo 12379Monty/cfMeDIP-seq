@@ -1,0 +1,90 @@
+PMID- 35379172
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220406
+LR  - 20220408
+IS  - 1471-2105 (Electronic)
+IS  - 1471-2105 (Linking)
+VI  - 23
+IP  - 1
+DP  - 2022 Apr 4
+TI  - Probabilistic modeling methods for cell-free DNA methylation based cancer 
+      classification.
+PG  - 119
+LID - 10.1186/s12859-022-04651-9 [doi]
+LID - 119
+AB  - BACKGROUND: cfMeDIP-seq is a low-cost method for determining the DNA methylation 
+      status of cell-free DNA and it has been successfully combined with statistical 
+      methods for accurate cancer diagnostics. We investigate the diagnostic 
+      classification aspect by applying statistical tests and dimension reduction 
+      techniques for feature selection and probabilistic modeling for the cancer type 
+      classification, and we also study the effect of sequencing depth. METHODS: We 
+      experiment with a variety of statistical methods that use different feature 
+      selection and feature extraction methods as well as probabilistic classifiers for 
+      diagnostic decision making. We test the (moderated) t-tests and the Fisher's 
+      exact test for feature selection, principal component analysis (PCA) as well as 
+      iterative supervised PCA (ISPCA) for feature generation, and GLMnet and logistic 
+      regression methods with sparsity promoting priors for classification. 
+      Probabilistic programming language Stan is used to implement Bayesian inference 
+      for the probabilistic models. RESULTS AND CONCLUSIONS: We compare overlaps of 
+      differentially methylated genomic regions as chosen by different feature 
+      selection methods, and evaluate probabilistic classifiers by evaluating the area 
+      under the receiver operating characteristic scores on discovery and validation 
+      cohorts. While we observe that many methods perform equally well as, and 
+      occasionally considerably better than, GLMnet that was originally proposed for 
+      cfMeDIP-seq based cancer classification, we also observed that performance of 
+      different methods vary across sequencing depths, cancer types and study cohorts. 
+      Overall, methods that seem robust and promising include Fisher's exact test and 
+      ISPCA for feature selection as well as a simple logistic regression model with 
+      the number of hyper and hypo-methylated regions as features.
+CI  - © 2022. The Author(s).
+FAU - Halla-Aho, Viivi
+AU  - Halla-Aho V
+AD  - Department of Computer Science, Aalto University, Espoo, Finland. 
+      viivi.halla-aho@aalto.fi.
+FAU - Lähdesmäki, Harri
+AU  - Lähdesmäki H
+AD  - Department of Computer Science, Aalto University, Espoo, Finland. 
+      harri.lahdesmaki@aalto.fi.
+LA  - eng
+GR  - 292660/Academy of Finland/
+GR  - 311584/Academy of Finland/
+GR  - 335436/Academy of Finland/
+PT  - Journal Article
+DEP - 20220404
+PL  - England
+TA  - BMC Bioinformatics
+JT  - BMC bioinformatics
+JID - 100965194
+RN  - 0 (Cell-Free Nucleic Acids)
+SB  - IM
+MH  - Algorithms
+MH  - Bayes Theorem
+MH  - *Cell-Free Nucleic Acids
+MH  - DNA Methylation
+MH  - Humans
+MH  - Models, Statistical
+MH  - *Neoplasms/diagnosis/genetics
+PMC - PMC8978416
+OTO - NOTNLM
+OT  - Cell-free DNA
+OT  - CfMeDIP-seq
+OT  - DNA methylation
+OT  - Feature selection
+OT  - Probabilistic modeling
+COIS- The authors declare that they have no competing interests.
+EDAT- 2022/04/06 06:00
+MHDA- 2022/04/07 06:00
+PMCR- 2022/04/04
+CRDT- 2022/04/05 05:26
+PHST- 2021/06/10 00:00 [received]
+PHST- 2022/03/24 00:00 [accepted]
+PHST- 2022/04/05 05:26 [entrez]
+PHST- 2022/04/06 06:00 [pubmed]
+PHST- 2022/04/07 06:00 [medline]
+PHST- 2022/04/04 00:00 [pmc-release]
+AID - 10.1186/s12859-022-04651-9 [pii]
+AID - 4651 [pii]
+AID - 10.1186/s12859-022-04651-9 [doi]
+PST - epublish
+SO  - BMC Bioinformatics. 2022 Apr 4;23(1):119. doi: 10.1186/s12859-022-04651-9.

@@ -1,0 +1,13 @@
+name: "cfMeDIP-seq"
+output_dir: "_site"
+navbar:
+  title: "cfMeDIP-seq: Assay Protocol and Data Analysis"
+  type: default
+output:
+  html_document:
+    theme: cosmo
+    highlight: textmate
+    css: styles.css
+    includes:
+      before_body: _sidebar.html
+      after_body: _footer.html

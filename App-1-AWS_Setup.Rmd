@@ -1,0 +1,10 @@
+---
+title: AWS Setup
+---
+
+Detailed description of how to launch and appropriately
+configured instance.
+
+
+
+

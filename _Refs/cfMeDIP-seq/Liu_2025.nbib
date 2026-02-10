@@ -1,0 +1,164 @@
+PMID- 39389887
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250106
+LR  - 20250106
+IS  - 1569-8041 (Electronic)
+IS  - 0923-7534 (Linking)
+VI  - 36
+IP  - 1
+DP  - 2025 Jan
+TI  - Clinical validation of a tissue-agnostic genome-wide methylome enrichment 
+      molecular residual disease assay for head and neck malignancies.
+PG  - 108-117
+LID - S0923-7534(24)03929-2 [pii]
+LID - 10.1016/j.annonc.2024.08.2348 [doi]
+AB  - BACKGROUND: Outcomes for patients with locally advanced head and neck cancer 
+      (HNC) treated with curative intent remain disappointing, with 5-year survival 
+      rates at 50%. Most recurrences occur within the first 2 years after treatment, 
+      providing a window of opportunity to identify patients with molecular residual 
+      disease (MRD). A tissue-agnostic test for MRD detection in patients with human 
+      papillomavirus (HPV) positive and negative HNC, where tissue is often scarce, is 
+      needed. PATIENTS AND METHODS: Patients with stage I-IVB HNC, including patients 
+      positive and negative for HPV, were enrolled and peripheral blood plasma was 
+      collected longitudinally at diagnosis and ∼3, 12, and 24 months after curative 
+      intent treatment. The full cohort includes 325 patients with 1155 samples. 
+      Samples were split into distinct sets to train and validate a classifier capable 
+      of identifying MRD using a tissue-agnostic genome-wide methylome enrichment 
+      platform. The primary endpoint was recurrence-free survival (RFS). RESULTS: With 
+      a median follow-up of 60 months, patients in the blinded validation set with MRD 
+      positivity experienced significantly worse RFS with a hazard ratio (HR) of 35.7 
+      [95% confidence interval (CI) 10.8-117.8; P < 0.0001]. For patients with HPV 
+      negativity, HR was 42.3 (95% CI 9.8-182.3; P < 0.0001); for patients with 
+      HPV-positive oropharyngeal cancer, HR was 24.1 (95% CI 3.0-196.8; P < 0.0001). 
+      Moreover, the lead time between MRD positivity and clinical recurrence was up to 
+      14.9 months, with a mean lead time of 4.1 months. Surveillance sensitivity was 
+      91% (95% CI 77% to 97%) and specificity was 88% (95% CI 80% to 93%). CONCLUSIONS: 
+      Here we validate the clinical performance characteristics of a tissue-agnostic 
+      genome-wide methylome enrichment assay for MRD detection in patients with HNC. 
+      The MRD detection test showed high sensitivity for identifying recurrence at high 
+      specificity across different anatomical sites, HPV status, and treatment 
+      regimens, highlighting the broad applicability for MRD detection in patients with 
+      HNC.
+CI  - Copyright © 2024 The Authors. Published by Elsevier Ltd.. All rights reserved.
+FAU - Liu, G
+AU  - Liu G
+AD  - Princess Margaret Cancer Centre, University Health Network, Toronto; Department 
+      of Medical Biophysics, University of Toronto, Toronto, Canada. Electronic 
+      address: Geoffrey.Liu@uhn.ca.
+FAU - Huang, S H
+AU  - Huang SH
+AD  - Princess Margaret Cancer Centre, University Health Network, Toronto.
+FAU - Ailles, L
+AU  - Ailles L
+AD  - Princess Margaret Cancer Centre, University Health Network, Toronto; Department 
+      of Medical Biophysics, University of Toronto, Toronto, Canada.
+FAU - Rey-McIntyre, K
+AU  - Rey-McIntyre K
+AD  - Princess Margaret Cancer Centre, University Health Network, Toronto.
+FAU - Melton, C A
+AU  - Melton CA
+AD  - Adela, Inc., Foster City, USA.
+FAU - Shen, S Y
+AU  - Shen SY
+AD  - Adela, Inc., Foster City, USA.
+FAU - Burgener, J M
+AU  - Burgener JM
+AD  - Adela, Inc., Foster City, USA.
+FAU - Brown, B
+AU  - Brown B
+AD  - Adela, Inc., Foster City, USA.
+FAU - Zhang, J
+AU  - Zhang J
+AD  - Adela, Inc., Foster City, USA.
+FAU - Min, J
+AU  - Min J
+AD  - Adela, Inc., Foster City, USA.
+FAU - Wang, Y
+AU  - Wang Y
+AD  - Adela, Inc., Foster City, USA.
+FAU - Hall, O
+AU  - Hall O
+AD  - Adela, Inc., Foster City, USA.
+FAU - Jones, J T
+AU  - Jones JT
+AD  - Adela, Inc., Foster City, USA.
+FAU - Budhraja, K
+AU  - Budhraja K
+AD  - Adela, Inc., Foster City, USA.
+FAU - Provance, J B
+AU  - Provance JB
+AD  - Adela, Inc., Foster City, USA.
+FAU - Sosa, E V
+AU  - Sosa EV
+AD  - Adela, Inc., Foster City, USA.
+FAU - Licon, A
+AU  - Licon A
+AD  - Adela, Inc., Foster City, USA.
+FAU - Williams, A
+AU  - Williams A
+AD  - Adela, Inc., Foster City, USA.
+FAU - Bratman, S V
+AU  - Bratman SV
+AD  - Princess Margaret Cancer Centre, University Health Network, Toronto; Department 
+      of Medical Biophysics, University of Toronto, Toronto, Canada.
+FAU - Allen, B A
+AU  - Allen BA
+AD  - Adela, Inc., Foster City, USA.
+FAU - Zhang, J
+AU  - Zhang J
+AD  - Adela, Inc., Foster City, USA.
+FAU - Hartman, A-R
+AU  - Hartman AR
+AD  - Adela, Inc., Foster City, USA.
+FAU - De Carvalho, D D
+AU  - De Carvalho DD
+AD  - Princess Margaret Cancer Centre, University Health Network, Toronto; Department 
+      of Medical Biophysics, University of Toronto, Toronto, Canada.
+LA  - eng
+PT  - Journal Article
+PT  - Validation Study
+DEP - 20240914
+PL  - England
+TA  - Ann Oncol
+JT  - Annals of oncology : official journal of the European Society for Medical 
+      Oncology
+JID - 9007735
+RN  - 0 (Biomarkers, Tumor)
+SB  - IM
+MH  - Humans
+MH  - *Neoplasm, Residual/genetics/diagnosis
+MH  - Male
+MH  - *Head and Neck Neoplasms/genetics/virology/diagnosis/pathology
+MH  - Female
+MH  - Middle Aged
+MH  - Aged
+MH  - Adult
+MH  - DNA Methylation
+MH  - Neoplasm Recurrence, Local/genetics/pathology/virology
+MH  - Papillomavirus Infections/virology/diagnosis/genetics
+MH  - Epigenome
+MH  - Aged, 80 and over
+MH  - Biomarkers, Tumor/genetics
+MH  - Disease-Free Survival
+OTO - NOTNLM
+OT  - cfDNA
+OT  - cfMeDIP-seq
+OT  - head and neck cancer
+OT  - liquid biopsy
+OT  - molecular residual disease
+OT  - precision medicine
+EDAT- 2024/10/11 07:19
+MHDA- 2025/01/07 00:21
+CRDT- 2024/10/10 21:56
+PHST- 2024/08/09 00:00 [received]
+PHST- 2024/08/24 00:00 [revised]
+PHST- 2024/08/29 00:00 [accepted]
+PHST- 2025/01/07 00:21 [medline]
+PHST- 2024/10/11 07:19 [pubmed]
+PHST- 2024/10/10 21:56 [entrez]
+AID - S0923-7534(24)03929-2 [pii]
+AID - 10.1016/j.annonc.2024.08.2348 [doi]
+PST - ppublish
+SO  - Ann Oncol. 2025 Jan;36(1):108-117. doi: 10.1016/j.annonc.2024.08.2348. Epub 2024 
+      Sep 14.
